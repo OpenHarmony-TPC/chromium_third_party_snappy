@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "snappy",
+        "License": "BSD-3-Clause",
+        "License File": "COPYING",
+        "Version Number": "32ded457c0b1fe78ceb8397632c416568d6714a0",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/google/snappy.git@32ded457c0b1fe78ceb8397632c416568d6714a0",
+        "Description": "第三方软件snappy，高速压缩库"
+    }
+]
